@@ -10,7 +10,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.307e+14",
+        "Revenue Estimate": "1.308e+14",
         "Ticker": "000660.KS"
       },
       "end": "2027-01-28",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-11-28T05:54:56+00:00",
+  "updated_at": "2026-11-29T20:14:11+00:00",
   "version": 1
 }
