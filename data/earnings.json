@@ -291,7 +291,7 @@
       "category": "earnings",
       "description": {
         "Company": "Salesforce, Inc.",
-        "EPS Estimate": "3.446",
+        "EPS Estimate": "3.447",
         "Earnings Date": "2026-12-02",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
@@ -317,7 +317,7 @@
       "category": "earnings",
       "description": {
         "Company": "Dell Technologies Inc.",
-        "EPS Estimate": "8.582",
+        "EPS Estimate": "8.573",
         "Earnings Date": "2027-02-25",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -655,12 +655,12 @@
       "category": "earnings",
       "description": {
         "Company": "Palantir Technologies Inc.",
-        "EPS Estimate": "0.5202",
+        "EPS Estimate": "0.5229",
         "Earnings Date": "2027-02-01",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.672e+09",
+        "Revenue Estimate": "2.675e+09",
         "Ticker": "PLTR"
       },
       "end": "2027-02-02",
@@ -733,12 +733,12 @@
       "category": "earnings",
       "description": {
         "Company": "Snowflake Inc.",
-        "EPS Estimate": "0.5976",
+        "EPS Estimate": "0.5981",
         "Earnings Date": "2026-12-02",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.654e+09",
+        "Revenue Estimate": "1.655e+09",
         "Ticker": "SNOW"
       },
       "end": "2026-12-03",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-01T01:35:16+00:00",
+  "updated_at": "2026-12-01T13:45:41+00:00",
   "version": 1
 }
