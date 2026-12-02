@@ -10,7 +10,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.307e+14",
+        "Revenue Estimate": "1.302e+14",
         "Ticker": "000660.KS"
       },
       "end": "2027-01-28",
@@ -36,7 +36,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.249e+14",
+        "Revenue Estimate": "2.25e+14",
         "Ticker": "005930.KS"
       },
       "end": "2027-01-28",
@@ -135,7 +135,7 @@
       "category": "earnings",
       "description": {
         "Company": "Amazon.com, Inc.",
-        "EPS Estimate": "2.491",
+        "EPS Estimate": "2.494",
         "Earnings Date": "2027-02-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -473,12 +473,12 @@
       "category": "earnings",
       "description": {
         "Company": "Marvell Technology, Inc.",
-        "EPS Estimate": "1.101",
+        "EPS Estimate": "1.385",
         "Earnings Date": "2026-12-01",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.152e+09",
+        "Revenue Estimate": "3.773e+09",
         "Ticker": "MRVL"
       },
       "end": "2026-12-02",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-01T13:45:41+00:00",
+  "updated_at": "2026-12-02T10:31:50+00:00",
   "version": 1
 }
