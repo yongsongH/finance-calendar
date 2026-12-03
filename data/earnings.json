@@ -135,7 +135,7 @@
       "category": "earnings",
       "description": {
         "Company": "Amazon.com, Inc.",
-        "EPS Estimate": "2.494",
+        "EPS Estimate": "2.491",
         "Earnings Date": "2027-02-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -239,12 +239,12 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "3.83",
+        "EPS Estimate": "3.828",
         "Earnings Date": "2026-12-09",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.491e+10",
+        "Revenue Estimate": "3.489e+10",
         "Ticker": "AVGO"
       },
       "end": "2026-12-10",
@@ -292,14 +292,14 @@
       "description": {
         "Company": "Salesforce, Inc.",
         "EPS Estimate": "3.447",
-        "Earnings Date": "2026-12-02",
+        "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
-        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.146e+10",
+        "Revenue Estimate": "1.225e+10",
         "Ticker": "CRM"
       },
-      "end": "2026-12-03",
+      "end": "2027-02-25",
       "kind": "earnings",
       "metadata": {
         "company": "Salesforce, Inc.",
@@ -308,9 +308,9 @@
       "scope": "earnings:CRM",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/CRM/",
-      "start": "2026-12-02",
+      "start": "2027-02-24",
       "summary": "📊 CRM · Salesforce, Inc. 财报 [TAS]",
-      "uid": "earnings-CRM-2026Q4@finance-calendar"
+      "uid": "earnings-CRM-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -473,12 +473,12 @@
       "category": "earnings",
       "description": {
         "Company": "Marvell Technology, Inc.",
-        "EPS Estimate": "1.472",
+        "EPS Estimate": "1.101",
         "Earnings Date": "2027-03-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.895e+09",
+        "Revenue Estimate": "3.152e+09",
         "Ticker": "MRVL"
       },
       "end": "2027-03-05",
@@ -525,12 +525,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.25",
+        "EPS Estimate": "38.19",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.176e+10",
+        "Revenue Estimate": "6.169e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -733,15 +733,15 @@
       "category": "earnings",
       "description": {
         "Company": "Snowflake Inc.",
-        "EPS Estimate": "0.5981",
-        "Earnings Date": "2026-12-02",
+        "EPS Estimate": "0.6311",
+        "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
-        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.655e+09",
+        "Revenue Estimate": "1.786e+09",
         "Ticker": "SNOW"
       },
-      "end": "2026-12-03",
+      "end": "2027-02-25",
       "kind": "earnings",
       "metadata": {
         "company": "Snowflake Inc.",
@@ -750,9 +750,9 @@
       "scope": "earnings:SNOW",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/SNOW/",
-      "start": "2026-12-02",
+      "start": "2027-02-24",
       "summary": "📊 SNOW · Snowflake Inc. 财报 [TAS]",
-      "uid": "earnings-SNOW-2026Q4@finance-calendar"
+      "uid": "earnings-SNOW-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-02T19:44:06+00:00",
+  "updated_at": "2026-12-03T14:51:27+00:00",
   "version": 1
 }
