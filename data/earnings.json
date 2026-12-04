@@ -296,7 +296,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.225e+10",
+        "Revenue Estimate": "1.223e+10",
         "Ticker": "CRM"
       },
       "end": "2027-02-25",
@@ -733,7 +733,7 @@
       "category": "earnings",
       "description": {
         "Company": "Snowflake Inc.",
-        "EPS Estimate": "0.6311",
+        "EPS Estimate": "0.6305",
         "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-03T14:51:27+00:00",
+  "updated_at": "2026-12-04T12:31:57+00:00",
   "version": 1
 }
