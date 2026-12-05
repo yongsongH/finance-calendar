@@ -577,7 +577,7 @@
       "category": "earnings",
       "description": {
         "Company": "ServiceNow, Inc.",
-        "EPS Estimate": "1.068",
+        "EPS Estimate": "1.066",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -759,7 +759,7 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5047",
+        "EPS Estimate": "0.5033",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-04T12:31:57+00:00",
+  "updated_at": "2026-12-05T05:41:03+00:00",
   "version": 1
 }
