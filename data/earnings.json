@@ -36,7 +36,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.25e+14",
+        "Revenue Estimate": "2.245e+14",
         "Ticker": "005930.KS"
       },
       "end": "2027-01-28",
@@ -317,7 +317,7 @@
       "category": "earnings",
       "description": {
         "Company": "Dell Technologies Inc.",
-        "EPS Estimate": "8.573",
+        "EPS Estimate": "8.586",
         "Earnings Date": "2027-02-25",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -525,12 +525,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.19",
+        "EPS Estimate": "38.26",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.169e+10",
+        "Revenue Estimate": "6.192e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -733,7 +733,7 @@
       "category": "earnings",
       "description": {
         "Company": "Snowflake Inc.",
-        "EPS Estimate": "0.6305",
+        "EPS Estimate": "0.6312",
         "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-05T05:41:03+00:00",
+  "updated_at": "2026-12-08T01:41:11+00:00",
   "version": 1
 }
