@@ -5,7 +5,7 @@
       "category": "earnings",
       "description": {
         "Company": "SK hynix",
-        "EPS Estimate": "1.183e+05",
+        "EPS Estimate": "1.189e+05",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -36,7 +36,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.228e+14",
+        "Revenue Estimate": "2.227e+14",
         "Ticker": "005930.KS"
       },
       "end": "2027-01-28",
@@ -239,7 +239,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.254",
+        "EPS Estimate": "4.258",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -525,12 +525,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.26",
+        "EPS Estimate": "38.28",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.192e+10",
+        "Revenue Estimate": "6.194e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -790,7 +790,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.708e+12",
+        "Revenue Estimate": "1.71e+12",
         "Ticker": "TSM"
       },
       "end": "2027-01-15",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-10T12:34:09+00:00",
+  "updated_at": "2026-12-11T05:37:52+00:00",
   "version": 1
 }
