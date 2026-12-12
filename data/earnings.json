@@ -5,7 +5,7 @@
       "category": "earnings",
       "description": {
         "Company": "SK hynix",
-        "EPS Estimate": "1.189e+05",
+        "EPS Estimate": "1.19e+05",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -31,7 +31,7 @@
       "category": "earnings",
       "description": {
         "Company": "SamsungElec",
-        "EPS Estimate": "1.655e+04",
+        "EPS Estimate": "1.645e+04",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -239,7 +239,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.261",
+        "EPS Estimate": "3.828",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -291,7 +291,7 @@
       "category": "earnings",
       "description": {
         "Company": "Salesforce, Inc.",
-        "EPS Estimate": "3.447",
+        "EPS Estimate": "3.429",
         "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -322,7 +322,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "5.682e+10",
+        "Revenue Estimate": "5.683e+10",
         "Ticker": "DELL"
       },
       "end": "2027-02-26",
@@ -473,12 +473,12 @@
       "category": "earnings",
       "description": {
         "Company": "Marvell Technology, Inc.",
-        "EPS Estimate": "1.101",
+        "EPS Estimate": "1.472",
         "Earnings Date": "2027-03-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.152e+09",
+        "Revenue Estimate": "3.895e+09",
         "Ticker": "MRVL"
       },
       "end": "2027-03-05",
@@ -551,7 +551,7 @@
       "category": "earnings",
       "description": {
         "Company": "Netflix, Inc.",
-        "EPS Estimate": "0.676",
+        "EPS Estimate": "0.6765",
         "Earnings Date": "2027-01-19",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-12T05:35:31+00:00",
+  "updated_at": "2026-12-12T13:21:51+00:00",
   "version": 1
 }
