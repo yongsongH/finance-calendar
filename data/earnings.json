@@ -629,12 +629,12 @@
       "category": "earnings",
       "description": {
         "Company": "Oracle Corporation",
-        "EPS Estimate": "2.065",
+        "EPS Estimate": "2.068",
         "Earnings Date": "2027-03-11",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.378e+10",
+        "Revenue Estimate": "2.383e+10",
         "Ticker": "ORCL"
       },
       "end": "2027-03-12",
@@ -759,7 +759,7 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5033",
+        "EPS Estimate": "0.5069",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-15T17:57:40+00:00",
+  "updated_at": "2026-12-16T05:46:19+00:00",
   "version": 1
 }
