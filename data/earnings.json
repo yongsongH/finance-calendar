@@ -5,12 +5,12 @@
       "category": "earnings",
       "description": {
         "Company": "SK hynix",
-        "EPS Estimate": "1.181e+05",
+        "EPS Estimate": "1.182e+05",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.299e+14",
+        "Revenue Estimate": "1.3e+14",
         "Ticker": "000660.KS"
       },
       "end": "2027-01-28",
@@ -31,12 +31,12 @@
       "category": "earnings",
       "description": {
         "Company": "SamsungElec",
-        "EPS Estimate": "1.645e+04",
+        "EPS Estimate": "1.635e+04",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.227e+14",
+        "Revenue Estimate": "2.222e+14",
         "Ticker": "005930.KS"
       },
       "end": "2027-01-28",
@@ -317,12 +317,12 @@
       "category": "earnings",
       "description": {
         "Company": "Dell Technologies Inc.",
-        "EPS Estimate": "8.586",
+        "EPS Estimate": "8.579",
         "Earnings Date": "2027-02-25",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "5.683e+10",
+        "Revenue Estimate": "5.681e+10",
         "Ticker": "DELL"
       },
       "end": "2027-02-26",
@@ -525,12 +525,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.44",
+        "EPS Estimate": "42.25",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.216e+10",
+        "Revenue Estimate": "6.738e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-17T04:18:35+00:00",
+  "updated_at": "2026-12-18T03:39:14+00:00",
   "version": 1
 }
