@@ -759,12 +759,12 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5069",
+        "EPS Estimate": "0.5015",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.905e+10",
+        "Revenue Estimate": "2.909e+10",
         "Ticker": "TSLA"
       },
       "end": "2027-01-28",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-18T17:34:14+00:00",
+  "updated_at": "2026-12-19T03:34:04+00:00",
   "version": 1
 }
