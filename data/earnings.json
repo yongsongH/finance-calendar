@@ -36,7 +36,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.222e+14",
+        "Revenue Estimate": "2.218e+14",
         "Ticker": "005930.KS"
       },
       "end": "2027-01-28",
@@ -109,7 +109,7 @@
       "category": "earnings",
       "description": {
         "Company": "Advanced Micro Devices, Inc.",
-        "EPS Estimate": "2.932",
+        "EPS Estimate": "2.938",
         "Earnings Date": "2027-02-02",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -421,12 +421,12 @@
       "category": "earnings",
       "description": {
         "Company": "Lam Research Corporation",
-        "EPS Estimate": "2.349",
+        "EPS Estimate": "2.35",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "8.644e+09",
+        "Revenue Estimate": "8.645e+09",
         "Ticker": "LRCX"
       },
       "end": "2027-01-28",
@@ -452,7 +452,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.517e+10",
+        "Revenue Estimate": "7.519e+10",
         "Ticker": "META"
       },
       "end": "2027-01-28",
@@ -660,7 +660,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.674e+09",
+        "Revenue Estimate": "2.673e+09",
         "Ticker": "PLTR"
       },
       "end": "2027-02-02",
@@ -681,12 +681,12 @@
       "category": "earnings",
       "description": {
         "Company": "QUALCOMM Incorporated",
-        "EPS Estimate": "2.255",
+        "EPS Estimate": "2.266",
         "Earnings Date": "2027-02-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.082e+10",
+        "Revenue Estimate": "1.083e+10",
         "Ticker": "QCOM"
       },
       "end": "2027-02-04",
@@ -759,12 +759,12 @@
       "category": "earnings",
       "description": {
         "Company": "Tesla, Inc.",
-        "EPS Estimate": "0.5023",
+        "EPS Estimate": "0.5039",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.911e+10",
+        "Revenue Estimate": "2.913e+10",
         "Ticker": "TSLA"
       },
       "end": "2027-01-28",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-22T05:11:33+00:00",
+  "updated_at": "2026-12-22T18:59:36+00:00",
   "version": 1
 }
