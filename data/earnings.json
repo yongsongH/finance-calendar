@@ -421,12 +421,12 @@
       "category": "earnings",
       "description": {
         "Company": "Lam Research Corporation",
-        "EPS Estimate": "2.35",
+        "EPS Estimate": "2.349",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "8.645e+09",
+        "Revenue Estimate": "8.644e+09",
         "Ticker": "LRCX"
       },
       "end": "2027-01-28",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-24T04:35:40+00:00",
+  "updated_at": "2026-12-24T18:32:15+00:00",
   "version": 1
 }
