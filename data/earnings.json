@@ -109,12 +109,12 @@
       "category": "earnings",
       "description": {
         "Company": "Advanced Micro Devices, Inc.",
-        "EPS Estimate": "2.938",
+        "EPS Estimate": "2.936",
         "Earnings Date": "2027-02-02",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.706e+10",
+        "Revenue Estimate": "1.705e+10",
         "Ticker": "AMD"
       },
       "end": "2027-02-03",
@@ -764,7 +764,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "2.914e+10",
+        "Revenue Estimate": "2.913e+10",
         "Ticker": "TSLA"
       },
       "end": "2027-01-28",
@@ -859,6 +859,6 @@
       "uid": "earnings-VRT-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-31T19:41:37+00:00",
+  "updated_at": "2027-01-01T04:58:55+00:00",
   "version": 1
 }
